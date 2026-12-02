@@ -13,16 +13,16 @@ not necessary to have a models as you directly interact with the database
  
 COMPLETE: 
 
-Admin_login.py 
-Cust_login.py (has a registration page)
-Driver_log.py 
-customer_dashboard.py
-Admin_dashboard.py
+Admin_login.py, 
+Cust_login.py (has a registration page), 
+Driver_log.py, 
+customer_dashboard.py, 
+Admin_dashboard.py, 
 
  Database 
 
 MADE FROM GROUP (UN-UPDATED)
 
-draftdb.py
+draftdb.py, 
 drafttables.py
 

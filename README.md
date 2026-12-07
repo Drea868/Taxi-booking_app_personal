@@ -52,4 +52,8 @@ When an admin logs into their account they will only see a login screen if any c
  
                                                              DRIVER PAGE
     
-1.
+1. After login the only things the driver will see is the assigned and logout
+
+2. Assigned bookings- the driver can see the bookings assigned to them and chose to complete it and add a mark up of a booking fee which will then be saved and both admin and customer can see
+
+3. Log out - driver clicks the logout button and returns to the home screen 

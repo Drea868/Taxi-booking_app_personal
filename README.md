@@ -37,4 +37,19 @@ all files are completed
 6. Log out- Next to the Cancel booking button, there is a log out option if a customer clicks it the button will take them straight back to the welcome screen
 
                                                               ADMIN PAGE
+
+
+When an admin logs into their account they will only see a login screen if any credentials are wrong they will get an error message
+
+ 1.After login- When the admin enters their credentials and is accepted into the system  they can either manage bookings where they see all users and their bookings, assign   drivers to a customer and log out
+
+ 2. Manage bookings- admins can only see the bookings and the times of bookings
+
+ 3. Assigning a driver- Admins must select a driver and customer to assign them. Once    driver is assigned they cannot assign that driver until the booking is completed
+
+ 4. Log out- Admins can simply press the button on the side of the assign driver button called logout once clicked it will take admins back to the welcome screen
+
  
+                                                             DRIVER PAGE
+    
+1.

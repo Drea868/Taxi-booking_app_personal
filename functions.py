@@ -14,7 +14,7 @@ def registration(full_name, email,phone_number, username,password,address ):
 
     if not full_name or not email or not phone_number or not username or not password or not address:
        conn.close() # checks if each field is filled
-       return "Registration failed please enter in all fields"
+       return False
     try:
       cursor.execute(""" INSERT INTO users(full_name, email, phone_number, username, password, address, role) 
       VALUES(?,?,?,?,?,?,?)""", (full_name,email,phone_number,username,password,address,role)) # inserts the information into the database
@@ -38,7 +38,7 @@ def login_customer(username, password):
 
    if not username or not password: # checks username and password
       conn.close()
-      return" Error occurred please check username and password"
+      return False
 
    cursor.execute("SELECT * FROM users WHERE username=? AND password=? AND role=?", (username, password, role)) # gets the existing user from database
    user = cursor.fetchone()
@@ -56,7 +56,7 @@ def login_admin(username, password):
 
    if not username or not password:
       conn.close()
-      return "Error occurred please check username and password "
+      return False
    
    cursor.execute("SELECT * FROM users WHERE username=? AND password=? AND role=?", (username, password, role))
    user= cursor.fetchone()
@@ -104,7 +104,7 @@ def Book_a_trip(user_id,pickup_location, dropoff_location, pickup_date, pickup_t
 
     if not pickup_location or not dropoff_location or not pickup_date or not pickup_time:
        conn.close()
-       return "Enter in all fields"
+       return False
     try:
        cursor.execute("""INSERT INTO bookings(user_id,pickup_location, dropoff_location, pickup_date, pickup_time)
        VALUES(?,?,?,?,?)""",(user_id,pickup_location,dropoff_location,pickup_date,pickup_time))

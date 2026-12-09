@@ -13,7 +13,8 @@ GUI ASPECT
 2.Cust_login.py (has a registration page)                                                                                                                 
 3.Driver_log.py                                                                                                                                           
 4.customer_dashboard.py                                                                                                                                 
-5.Admin_dashboard.py 
+5.Admin_dashboard.py                                                                                                                                 
+6.Driver_dashboard.py
 
 Complete:
  Database 
